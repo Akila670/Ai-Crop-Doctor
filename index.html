@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crop Problem Solutions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+    }
+
+    .problem-heading {
+      cursor: pointer;
+      font-weight: bold;
+      color: #2a4d69;
+      margin: 15px 0 5px;
+      padding: 10px;
+      background-color: #eef7ff;
+      border-left: 5px solid #2a4d69;
+    }
+
+    .problem-content {
+      display: none;
+      padding: 10px 15px;
+      background-color: #f9f9f9;
+      border: 1px solid #ccc;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>⚠️ Common Crop Problems - Click to View Solutions</h2>
+
+<!-- Problem 1 -->
+<div class="problem-heading" onclick="toggleSolution('pest')">
+  🐛 1. Pest Infestation
+</div>
+<div id="pest" class="problem-content">
+  <strong>Problem:</strong> Damage from aphids, stem borers, bollworms, etc.<br>
+  <strong>Solution:</strong> Use integrated pest management (IPM), neem-based sprays, pheromone traps, and encourage natural predators like ladybugs.
+</div>
+
+<!-- Problem 2 -->
+<div class="problem-heading" onclick="toggleSolution('weed')">
+  🌿 2. Weed Competition
+</div>
+<div id="weed" class="problem-content">
+  <strong>Problem:</strong> Weeds compete with crops for water, nutrients, and light.<br>
+  <strong>Solution:</strong> Apply mulch, use appropriate herbicides, manual or mechanical weeding, and crop rotation.
+</div>
+
+<!-- Problem 3 -->
+<div class="problem-heading" onclick="toggleSolution('water')">
+  💧 3. Water Stress (Drought / Waterlogging)
+</div>
+<div id="water" class="problem-content">
+  <strong>Problem:</strong> Crop damage due to too little or too much water.<br>
+  <strong>Solution:</strong> Use drought/flood-resistant varieties, install drainage or rainwater harvesting systems, and use drip or sprinkler irrigation.
+</div>
+
+<!-- Problem 4 -->
+<div class="problem-heading" onclick="toggleSolution('nutrient')">
+  🧪 4. Nutrient Deficiency
+</div>
+<div id="nutrient" class="problem-content">
+  <strong>Problem:</strong> Yellowing leaves, poor growth, reduced yield due to lack of essential nutrients.<br>
+  <strong>Solution:</strong> Conduct soil testing, apply balanced fertilizers (organic or chemical), and use compost or biofertilizers.
+</div>
+
+<!-- Problem 5 -->
+<div class="problem-heading" onclick="toggleSolution('disease')">
+  🦠 5. Diseases
+</div>
+<div id="disease" class="problem-content">
+  <strong>Problem:</strong> Fungal (blight, rust), bacterial, or viral infections.<br>
+  <strong>Solution:</strong> Use disease-resistant seeds, remove and destroy infected plants, apply recommended fungicides/bactericides, and rotate crops.
+</div>
+
+<!-- Problem 6 -->
+<div class="problem-heading" onclick="toggleSolution('climate')">
+  🌦️ 6. Climate-Related Stress
+</div>
+<div id="climate" class="problem-content">
+  <strong>Problem:</strong> Frost, hailstorms, high winds, or drought affecting crops.<br>
+  <strong>Solution:</strong> Use weather-resistant varieties, install windbreaks, use row covers/plastic tunnels, and plant at optimal seasonal times.
+</div>
+
+<!-- Problem 7 -->
+<div class="problem-heading" onclick="toggleSolution('soil')">
+  🌾 7. Soil Erosion and Degradation
+</div>
+<div id="soil" class="problem-content">
+  <strong>Problem:</strong> Loss of fertile topsoil due to erosion or poor practices.<br>
+  <strong>Solution:</strong> Use cover crops, organic matter, contour farming, and reduce tillage to protect soil health.
+</div>
+
+<!-- Problem 8 -->
+<div class="problem-heading" onclick="toggleSolution('yield')">
+  ⚠️ 8. Low Yield / Poor Germination
+</div>
+<div id="yield" class="problem-content">
+  <strong>Problem:</strong> Seeds fail to germinate or crops have poor productivity.<br>
+  <strong>Solution:</strong> Use certified seeds, sow at proper depth, treat seeds before sowing, and ensure proper soil moisture.
+</div>
+
+<script>
+  function toggleSolution(id) {
+    const contents = document.querySelectorAll('.problem-content');
+    contents.forEach(content => {
+      if (content.id !== id) {
+        content.style.display = 'none';
+      }
+    });
+
+    const selected = document.getElementById(id);
+    selected.style.display = selected.style.display === 'block' ? 'none' : 'block';
+  }
+</script>
+
+</body>
+</html>
